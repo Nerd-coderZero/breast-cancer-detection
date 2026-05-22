@@ -1,0 +1,30 @@
+# Dataset (download separately — too large for git)
+data/
+datasets/
+*.h5
+*.hdf5
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Notebook outputs (strip before committing)
+notebook/.ipynb_checkpoints/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Results (generated)
+results/
+figures/
+*.png
+*.jpg
+*.csv
+
+# System
+.DS_Store
